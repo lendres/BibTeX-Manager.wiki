@@ -4,8 +4,8 @@ BibTex Manager is a bib file editor built for individuals who use write LaTeX so
 * Importing and correcting bibliography entries from third-party sources.
 * Organizing the structure and order of bibliography entries and files.
 
-# Importing
+## Importing
 Third-party bibliography entries are often structured in odd or inconsistent ways.  They also frequently contain errors and do not use meaningful names for the cite keys.  _BibTeX Manager_ includes features for removing errors, organizing and renaming tag names, and automatically generating meaningful cite keys.
 
-# Organization
+## Organization
 _BibTeX Manager_ includes features to keep bibliography entries and files ordered.  Think of it as your personal OCD relief assistant.
