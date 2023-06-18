@@ -18,3 +18,4 @@ _BibTeX Manager_ features include:
 * Convert international unicode characters to LaTeX format.
 * Convert quotes to LaTeX format, e.g. replace "text" with ``text''.
 * Change the case of text, e.g. replace "THIS IS A TITLE OF A BOOK" with "This is a Title of a Book".
+* Removal of internal braces/external quotes, e.g. replace "title = "{This is a Title}"" with "title = {This is a Title}".
