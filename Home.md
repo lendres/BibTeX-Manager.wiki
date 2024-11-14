@@ -1,11 +1,9 @@
 # About
 BibTex Manager is a bib file editor built for individuals who write LaTeX markup (i.e., they don't use WYSIWYG style editors).  It is focused on rapid entry, fixing, and organization of bibliography entries.  It is built for speed and ease of entry.  It is designed for the customization of tools for fixing entries.  It may take a bit of customization to achieve all the results you want.  However, once done, you can automatically correct issues and create clean BibTeX entries with a couple of clicks.
 
-<!--
 <p align="center">
 <img src="https://github.com/lendres/BibTeX-Manager/blob/main/Documentation/BibTeX%20Manager.png" width="800" alt="BibTeX Manager main user interface.">
 </p>
--->
 
  It has a heavy emphasis on two features:
 * Importing and correcting bibliography entries from third-party sources.
